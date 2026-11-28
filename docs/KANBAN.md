@@ -1,34 +1,46 @@
-# Tablero Kanban — lista de tareas
+# Tablero Kanban
 
-Columnas del tablero (GitHub Projects o Trello): **Pendiente → En proceso → Terminado**.
+Columnas: **Pendiente → En proceso → Terminado**. Cada tarea indica su responsable y el commit con que se cerró.
 
-Cada tarjeta debe tener: descripción concreta, **responsable**, y al cerrarse, el **commit o Pull Request** que la resolvió. Mover las tarjetas a medida que avanza el trabajo (no todas al final).
+Integrantes: Eduardo Reinoso (`EleduRei`, `rama-integrante-1`) y Felipe Jara (`pipe-web`, `rama-integrante-2`).
 
-> Las tareas están agrupadas por funcionalidad completa (backend + frontend), como pide el enunciado: cada integrante debe trabajar en ambas capas. Completar la columna Responsable con la asignación real del equipo.
+## Terminado
 
-| # | Tarea | Capa | Responsable | Commit / PR |
-|---|---|---|---|---|
-| 1 | Crear repositorio, estructura `backend/` + `frontend/`, `.gitignore`, `.env.example` | Ambos | | |
-| 2 | Configurar NestJS: TypeORM + MySQL, ConfigModule, CORS, ValidationPipe, Swagger | Backend | | |
-| 3 | Entidades Usuario, Equipo, Torneo, Inscripcion, Partido, Resultado y relaciones | Backend | | |
-| 4 | Auth: registro, login, JWT, `JwtAuthGuard`, `RolesGuard`, `@Roles` | Backend | | |
-| 5 | Vue: proyecto Vite, router, `http.js`, `useAuth`, vistas Login y Registro, guard de navegación | Frontend | | |
-| 6 | Perfil de usuario (API `/usuarios/perfil` + `PerfilView`) | Ambos | | |
-| 7 | Equipos: CRUD, capitán, integrantes (API + `EquiposView` + `EquipoDetalleView`) | Ambos | | |
-| 8 | Torneos: CRUD solo ADMIN + filtros (API + `TorneosView`, `TorneoFormView`, `FiltrosTorneos`) | Ambos | | |
-| 9 | Inscripciones: reglas duplicado / cupo / cierre, aceptar-rechazar (API + pestaña en detalle de torneo) | Ambos | | |
-| 10 | Partidos: programar entre equipos inscritos, calendario (API + `PartidosView`) | Ambos | | |
-| 11 | Resultados oficiales y detalle de partido (API + `PartidoDetalleView`) | Ambos | | |
-| 12 | Ranking calculado (`ranking.util.ts`, `GET /torneos/:id/ranking`, `RankingTable`) | Ambos | | |
-| 13 | Componentes reutilizables: AlertMessage, ConfirmDialog, EmptyState, LoadingSpinner, StatusBadge | Frontend | | |
-| 14 | Seed de datos de prueba + `crear_bd.sql` + `consultas_verificacion.sql` | Backend | | |
-| 15 | Pruebas automáticas Jest (ranking, inscripciones, resultados, auth) | Backend | | |
-| 16 | Pruebas manuales documentadas (`docs/PRUEBAS_MANUALES.md`) | Ambos | | |
-| 17 | README completo, declaración de IA, aportes y bitácora | Ambos | | |
-| 18 | Integración final en `main` mediante Pull Request y verificación de funcionamiento | Ambos | | |
+| # | Tarea | Responsable | Commit |
+|---|---|---|---|
+| 1 | Estructura inicial: carpetas, package.json, .gitignore, .env.example y script SQL | Eduardo | `b1d071c` |
+| 2 | Conexión a MySQL con TypeORM y módulo de usuarios (perfil) | Eduardo | `aa88dee` |
+| 3 | Registro y login con JWT, bcrypt, JwtAuthGuard, RolesGuard y @Roles | Eduardo | `4aa8132` |
+| 4 | Equipos (capitán e integrantes) y torneos (CRUD, filtros y ranking) | Eduardo | `9061262` |
+| 5 | Base del frontend: router con rutas dinámicas y protección, sesión (useAuth) y cliente fetch | Eduardo | `cfb8977` |
+| 6 | Componentes reutilizables: alertas, tarjetas, ranking, diálogo de confirmación | Eduardo | `ad57f1d` |
+| 7 | Inscripciones con reglas de cupo, cierre y duplicados | Felipe | `77e6723` |
+| 8 | Partidos entre equipos inscritos y registro de resultados oficiales | Felipe | `4b5be95` |
+| 9 | Datos de prueba (seed) | Felipe | `5a108d7` |
+| 10 | Vistas: login, registro, inicio, torneos, equipos, partidos y perfil | Felipe | `e34e243` |
+| 11 | Documentación: pruebas manuales, Kanban y guía | Felipe | `459950a` |
+| 12 | Integración de ambas ramas en `main` | Eduardo y Felipe | Pull Request #2 (`6123b2a`) |
 
-## Bitácora (completar durante el trabajo)
+## En proceso
 
-| Fecha | Qué se planificó / cambió / qué problema apareció | Decisión tomada |
+| # | Tarea | Responsable |
 |---|---|---|
-| | | |
+| 13 | README final: reparto del trabajo, Kanban y autoevaluación | Eduardo |
+
+## Pendiente
+
+| # | Tarea | Responsable |
+|---|---|---|
+| 14 | Autoevaluación y coevaluación (`docs/AUTO_Y_COEVALUACION.md`) | Eduardo y Felipe |
+| 15 | Prueba final con `main`: clonar, correr el seed y repetir las pruebas manuales | Eduardo y Felipe |
+
+## Bitácora
+
+| Fecha | Qué pasó | Decisión |
+|---|---|---|
+| 23-11-2026 | Planificación del proyecto | Se dividió por funcionalidades. Eduardo: base, usuarios, login, equipos, torneos y base del frontend. Felipe: inscripciones, partidos, resultados, datos de prueba, vistas y documentación |
+| 23-11-2026 | Eduardo terminó su parte en `rama-integrante-1` | Felipe creó `rama-integrante-2` a partir de ella para usar los componentes y el router |
+| 23-11-2026 | Integración en `main` | Se unió todo con el Pull Request #2 |
+| | Cierre de README, Kanban y autoevaluación | |
+
+No tuvimos problemas relevantes durante el desarrollo.
