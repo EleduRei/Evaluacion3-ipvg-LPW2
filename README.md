@@ -121,12 +121,20 @@ Con la API encendida, entrar a **http://localhost:3000/docs**.
 
 ## Kanban y reparto del trabajo
 
-Tablero: _(pegar el link)_. Usamos las columnas Pendiente → En proceso → Terminado. La lista de tareas está en `docs/KANBAN.md`.
+Tablero: _(pegar el link)_. Usamos las columnas Pendiente → En proceso → Terminado. Las tareas, sus responsables y los commits están en `docs/KANBAN.md`.
 
-| Integrante | Qué hizo (front y back) |
-|---|---|
-| _(completar)_ | _(completar)_ |
-| _(completar)_ | _(completar)_ |
+Repartimos el trabajo por funcionalidades, así cada uno hizo una parte de backend y otra de frontend:
+
+| Integrante | Backend | Frontend |
+|---|---|---|
+| Eduardo Reinoso (`rama-integrante-1`) | Conexión a MySQL, usuarios, login con JWT y roles, equipos y torneos (con filtros y ranking) | Base de la app: router, sesión, cliente fetch y componentes reutilizables |
+| Felipe Jara (`rama-integrante-2`) | Inscripciones (cupo, cierre y duplicados), partidos, resultados y datos de prueba | Vistas: login, registro, inicio, torneos, equipos, partidos y perfil; documentación de pruebas |
+
+Las dos ramas se unieron a `main` con el Pull Request #2.
+
+## Autoevaluación y coevaluación
+
+Están en `docs/AUTO_Y_COEVALUACION.md`. Cada uno se evalúa a sí mismo y evalúa a su compañero, con evidencia de commits y del Kanban.
 
 ## Pruebas
 
