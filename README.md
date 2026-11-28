@@ -12,10 +12,10 @@ GameHub es una página web para ordenar eso:
 
 ## Integrantes
 
-| Nombre | Rama | GitHub |
-|---|---|---|
-| _(Eduardo Reinoso)_ | `rama-integrante-1` | _(eduardo.reinoso@virginiogomez.cl)_ |
-| _(Felipe Jara)_ | `rama-integrante-2` | _(felipe.jara9@virginiogomez.cl)_ |
+| Nombre | Rama | GitHub | Correo |
+|---|---|---|---|
+| Eduardo Reinoso | `rama-integrante-1` | `EleduRei` | eduardo.reinoso@virginiogomez.cl |
+| Felipe Jara | `rama-integrante-2` | `pipe-web` | felipe.jara9@virginiogomez.cl |
 
 ## Tecnologías
 
@@ -121,7 +121,7 @@ Con la API encendida, entrar a **http://localhost:3000/docs**.
 
 ## Kanban y reparto del trabajo
 
-Tablero: _(pegar el link)_. Usamos las columnas Pendiente → En proceso → Terminado. Las tareas, sus responsables y los commits están en `docs/KANBAN.md`.
+Tablero: https://github.com/users/EleduRei/projects/1. Usamos las columnas Pendiente → En progreso → Terminado. Las tareas, sus responsables y los commits están en `docs/KANBAN.md`.
 
 Repartimos el trabajo por funcionalidades, así cada uno hizo una parte de backend y otra de frontend:
 
@@ -146,7 +146,6 @@ Están en `docs/AUTO_Y_COEVALUACION.md`. Cada uno se evalúa a sí mismo y eval�
 - Las fechas salían un día antes por la zona horaria. Lo arreglamos armando la fecha en hora local (`utils/formato.js`).
 - Los errores de validación llegaban como lista y se veían mal. Ahora se juntan en un solo mensaje (`api/http.js`).
 - Cuando el token vencía, la app seguía "logueada". Ahora cierra la sesión sola y te manda al login.
-- _(agregar los que tuvieron ustedes)_
 
 ## Uso de IA
 
