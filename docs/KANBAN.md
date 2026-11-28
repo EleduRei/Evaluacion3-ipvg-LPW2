@@ -1,6 +1,8 @@
 # Tablero Kanban
 
-Columnas: **Pendiente → En proceso → Terminado**. Cada tarea indica su responsable y el commit con que se cerró.
+Tablero en GitHub: https://github.com/users/EleduRei/projects/1
+
+Columnas: **Pendiente → En progreso → Terminado**. Cada tarea indica su responsable y el commit con que se cerró.
 
 Integrantes: Eduardo Reinoso (`EleduRei`, `rama-integrante-1`) y Felipe Jara (`pipe-web`, `rama-integrante-2`).
 
@@ -20,18 +22,17 @@ Integrantes: Eduardo Reinoso (`EleduRei`, `rama-integrante-1`) y Felipe Jara (`p
 | 10 | Vistas: login, registro, inicio, torneos, equipos, partidos y perfil | Felipe | `e34e243` |
 | 11 | Documentación: pruebas manuales, Kanban y guía | Felipe | `459950a` |
 | 12 | Integración de ambas ramas en `main` | Eduardo y Felipe | Pull Request #2 (`6123b2a`) |
+| 13 | README final: reparto del trabajo, Kanban y autoevaluación de Eduardo | Eduardo | `caf72e8` |
 
-## En proceso
+## En progreso
 
-| # | Tarea | Responsable |
-|---|---|---|
-| 13 | README final: reparto del trabajo, Kanban y autoevaluación | Eduardo |
+(sin tareas)
 
 ## Pendiente
 
 | # | Tarea | Responsable |
 |---|---|---|
-| 14 | Autoevaluación y coevaluación (`docs/AUTO_Y_COEVALUACION.md`) | Eduardo y Felipe |
+| 14 | Autoevaluación y coevaluación de Felipe | Felipe |
 | 15 | Prueba final con `main`: clonar, correr el seed y repetir las pruebas manuales | Eduardo y Felipe |
 
 ## Bitácora
@@ -41,6 +42,6 @@ Integrantes: Eduardo Reinoso (`EleduRei`, `rama-integrante-1`) y Felipe Jara (`p
 | 23-11-2026 | Planificación del proyecto | Se dividió por funcionalidades. Eduardo: base, usuarios, login, equipos, torneos y base del frontend. Felipe: inscripciones, partidos, resultados, datos de prueba, vistas y documentación |
 | 23-11-2026 | Eduardo terminó su parte en `rama-integrante-1` | Felipe creó `rama-integrante-2` a partir de ella para usar los componentes y el router |
 | 23-11-2026 | Integración en `main` | Se unió todo con el Pull Request #2 |
-| | Cierre de README, Kanban y autoevaluación | |
+| 28-11-2026 | Se armó el tablero en GitHub Projects con las tareas ya hechas, enlazadas a sus commits | Se completaron el README, el Kanban y la autoevaluación de Eduardo |
 
 No tuvimos problemas relevantes durante el desarrollo.
