@@ -23,6 +23,7 @@ Integrantes: Eduardo Reinoso (`EleduRei`, `rama-integrante-1`) y Felipe Jara (`p
 | 11 | Documentación: pruebas manuales, Kanban y guía | Felipe | `459950a` |
 | 12 | Integración de ambas ramas en `main` | Eduardo y Felipe | Pull Request #2 (`6123b2a`) |
 | 13 | README final: reparto del trabajo, Kanban y autoevaluación de Eduardo | Eduardo | `caf72e8` |
+| 14 | Autoevaluación y coevaluación de Felipe (`docs/AUTO_Y_COEVALUACION.md`) | Felipe | Commit en `rama-integrante-2` |
 
 ## En progreso
 
@@ -32,7 +33,6 @@ Integrantes: Eduardo Reinoso (`EleduRei`, `rama-integrante-1`) y Felipe Jara (`p
 
 | # | Tarea | Responsable |
 |---|---|---|
-| 14 | Autoevaluación y coevaluación de Felipe | Felipe |
 | 15 | Prueba final con `main`: clonar, correr el seed y repetir las pruebas manuales | Eduardo y Felipe |
 
 ## Bitácora
@@ -43,5 +43,6 @@ Integrantes: Eduardo Reinoso (`EleduRei`, `rama-integrante-1`) y Felipe Jara (`p
 | 23-11-2026 | Eduardo terminó su parte en `rama-integrante-1` | Felipe creó `rama-integrante-2` a partir de ella para usar los componentes y el router |
 | 23-11-2026 | Integración en `main` | Se unió todo con el Pull Request #2 |
 | 28-11-2026 | Se armó el tablero en GitHub Projects con las tareas ya hechas, enlazadas a sus commits | Se completaron el README, el Kanban y la autoevaluación de Eduardo |
+| 30-11-2026 | Felipe subió su autoevaluación y coevaluación desde `rama-integrante-2` | Se integra a `main` con un Pull Request |
 
 No tuvimos problemas relevantes durante el desarrollo.
